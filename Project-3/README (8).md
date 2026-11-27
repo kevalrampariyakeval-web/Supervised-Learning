@@ -202,9 +202,9 @@ jupyter notebook
 - Hyperparameter tuning and cross-validation
 - Understanding the business impact of False Negatives
 
+<div align="center">
 ## 👨‍💻 Author
 
-<div align="center">
 
 ### **Keval Rampariya**
 **Aspiring Data Analyst | Machine Learning Enthusiast**
