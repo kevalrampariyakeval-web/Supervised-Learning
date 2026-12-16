@@ -167,8 +167,7 @@ Python · NumPy · Pandas · SciPy · scikit-learn · Matplotlib
 
 <div align="center">
 
-[⬆ Back to top](#-message-intelligence)
-
+ 
 ⭐ **If you found this project useful, give it a star!** ⭐
 
 </div>
